@@ -91,7 +91,7 @@ const QUIZ = {
     {
       text: "D'où proviennent les cicatrices sur le visage de Clara ?",
       image: "",
-      answers: ["D'une sombre histoire de pinceau...", "D'un "octogone" avec un chien !", "D'une tentative d'assasinat fratricide", "Toutes ces raisons. Oo""],
+      answers: ["D'une sombre histoire de pinceau...", "D'un octogone avec un chien !", "D'une tentative d'assasinat fratricide", "Toutes ces raisons. Oo""],
       correct: 3,
       time: 20,
     },
