@@ -26,7 +26,7 @@ const QUIZ = {
       time: 20,
     },
     {
-      text: "D'ailleurs... à qui s'adresse ce 'Bombastic side eye' de bébé Clara qui vient de se réveiller ?",
+      text: "D'ailleurs... à qui s'adresse ce Bombastic side eye de bébé Clara qui vient de se réveiller ?",
       image: "",
       answers: ["Véronique", "Thierry", "Marion", "Paul"],
       correct: 2,
