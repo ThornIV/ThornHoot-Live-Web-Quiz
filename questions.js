@@ -9,7 +9,7 @@
 // Points : de 1000 (réponse immédiate) à 500 (dernière seconde), 0 si faux.
 
 const QUIZ = {
-  title: "Quiz d'anniversaire",
+  title: "Clara est désormais une trentenaire... Allons voir si on la connait tant que ça !",
   questions: [
     {
       text: "Pour commencer, quelle est sa date de naissance ?",
