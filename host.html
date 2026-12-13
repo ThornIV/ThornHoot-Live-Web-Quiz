@@ -35,7 +35,7 @@ async function boot() {
     if (data) return attach(data);
     localStorage.removeItem("hostCode");
   }
-  stage.innerHTML = `<h1>${esc(QUIZ.title)}</h1><p class="lead">${QUIZ.questions.length} questions. Projette cette page sur la TV, tes invités rejoignent avec leur téléphone.</p>`;
+  stage.innerHTML = `<h1>${esc(QUIZ.title)}</h1><p class="lead">${QUIZ.questions.length} questions. Créer puis rejoignez avec vos téléphones !.</p>`;
   setBar("Créer la partie", createGame);
 }
 
