@@ -162,7 +162,7 @@ const QUIZ = {
       text: "Quel est son petit déjeuner bizarre favori ?",
       image: "media/CockroachSpongeBob.gif",
       answers: ["Les capres", "La pizza à l'ananas froide", "La soupe", "Le kimchi"],
-      correct: 1,
+      correct: 3,
       time: 20,
     },
     {
