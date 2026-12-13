@@ -180,7 +180,7 @@ const QUIZ = {
       time: 20,
     },
     {
-      text: "Quel est son sport préféré ?",
+      text: "Quelle est l'activité que Clara n'a JAMAIS testé ?",
       image: "",
       answers: ["Le chant (on chante Now We Are Free quand tu veux)", "Le simulateur de chute libre (un tube, de l'air et des figures)", "La poterie (une baleine dans un bol)", "Elle a TOUT fait (ben oui, elle est comme ça Clara)"],
       correct: 4,
