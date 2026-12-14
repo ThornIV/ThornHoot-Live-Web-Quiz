@@ -12,6 +12,12 @@ const QUIZ = {
   title: "Clara est désormais une trentenaire... Allons voir si on la connait tant que ça !",
   questions: [
     {
+      type: "slide",
+      title: "Clara est désormais une trentenaire !",
+      text: "Allons voir si on la connait tant que ça !",
+      image: "media/Happy_Birthday.gif", // optionnel : lien d'une image ou d'un GIF
+    },
+    {
       text: "Pour commencer, quelle est sa date de naissance ?",
       image: "media/born.png",
       answers: ["29/12/1996", "30/12/1996", "31/12/1996", "01/01/1997"],
