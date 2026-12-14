@@ -103,11 +103,10 @@ const QUIZ = {
       time: 20,
     },
     {
-      text: "Pause Chat",
-      image: "media/Cat_nail.gif",
-      answers: ["On le sait Clara et les chats c'est une longue histoire...", "2", "3", "4"],
-      correct: 1,
-      time: 20,
+      type: "slide",
+      title: "Pause chats",
+      text: "On le sait Clara et les chats c'est une longue histoire...",
+      image: "media/Cat_nail.gif", // optionnel : lien d'une image ou d'un GIF
     },
     {
       text: "Combien de chat Clara a-t-elle eu à Montréal ?",
