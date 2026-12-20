@@ -191,5 +191,19 @@ const QUIZ = {
       correct: 3,
       time: 20,
     },
+    {
+      text: "De quelle façon de monté à cheval Clara était-elle spécialiste ?",
+      image: "media/Crafting.jpg",
+      answers: ["A cru", "En cheval de main", "En amazone", "A califourchon"],
+      correct: 3,
+      time: 30,
+    },
+    {
+      text: "De quelle façon de monté à cheval Clara était-elle spécialiste ?",
+      image: "media/Crafting.jpg",
+      answers: ["A cru", "En cheval de main", "En amazone", "A califourchon"],
+      correct: 3,
+      time: 30,
+    },
   ],
 };
