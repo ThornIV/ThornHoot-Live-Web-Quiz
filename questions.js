@@ -143,6 +143,13 @@ const QUIZ = {
       time: 30,
     },
     {
+      text: "Quels sont les différents prénoms qu'a pu porter son chat Myrtille ?",
+      image: "media/Myrtille.png",
+      answers: ["Coquillette, Crevette, Martine, Mimi", "Barbatruc, Hubert, Martine, Mimi", "Moumou, Mama, Martine, Mimi", "Chouette, Melon, Martine, Mimi"],
+      correct: 0,
+      time: 30,
+    },
+    {
       text: "Dans combien de pays a-t-elle travaillé ?",
       image: "media/Work.png",
       answers: ["1", "2", "3", "4"],
@@ -185,25 +192,18 @@ const QUIZ = {
       time: 20,
     },
     {
+      text: "De quelle manière de monter à cheval Clara était-elle spécialiste ?",
+      image: "media/Horse.jpg",
+      answers: ["A califourchon", "En cheval de main", "En amazone", "A cru"],
+      correct: 3,
+      time: 30,
+    },
+    {
       text: "Quelle est l'activité que Clara n'a JAMAIS testé ?",
       image: "media/Crafting.jpg",
       answers: ["Le chant (on chante Now We Are Free quand tu veux)", "Le simulateur de chute libre (un tube, de l'air et des figures)", "La poterie (une baleine dans un bol)", "Elle a TOUT fait (ben oui, elle est comme ça Clara)"],
       correct: 3,
       time: 20,
-    },
-    {
-      text: "De quelle façon de monté à cheval Clara était-elle spécialiste ?",
-      image: "media/Crafting.jpg",
-      answers: ["A cru", "En cheval de main", "En amazone", "A califourchon"],
-      correct: 3,
-      time: 30,
-    },
-    {
-      text: "De quelle façon de monté à cheval Clara était-elle spécialiste ?",
-      image: "media/Crafting.jpg",
-      answers: ["A cru", "En cheval de main", "En amazone", "A califourchon"],
-      correct: 3,
-      time: 30,
     },
   ],
 };
