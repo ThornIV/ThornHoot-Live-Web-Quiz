@@ -61,7 +61,7 @@ const QUIZ = {
     },
     {
       text: "Clara est surnommée parfois STO... Que veut dire cet acronyme ?",
-      image: "",
+      image: "media/sto.png",
       answers: ["Style Tout Orangé (pour son sens du style)", "Salade Tomate Oignon (pour son palais délicat)", "Service du Travail Obligatoire (pour son sens du devoir)", "Security Token Offering (pour ses actions en crypto)"],
       correct: 1,
       time: 30,
