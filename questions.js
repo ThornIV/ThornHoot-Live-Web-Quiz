@@ -193,7 +193,7 @@ const QUIZ = {
     },
     {
       text: "De quelle manière de monter à cheval Clara était-elle spécialiste ?",
-      image: "media/Horse.jpg",
+      image: "media/Horse.gif",
       answers: ["A califourchon", "En cheval de main", "En amazone", "A cru"],
       correct: 3,
       time: 30,
