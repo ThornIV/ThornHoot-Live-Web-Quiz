@@ -143,10 +143,10 @@ const QUIZ = {
       time: 30,
     },
     {
-      text: "Quels sont les différents prénoms qu'a pu porter son chat Myrtille ?",
-      image: "media/Myrtille.png",
-      answers: ["Coquillette, Crevette, Martine, Mimi", "Barbatruc, Hubert, Martine, Mimi", "Moumou, Mama, Martine, Mimi", "Chouette, Melon, Martine, Mimi"],
-      correct: 0,
+      text: "Combien de chatons sont nés au ptimod ?",
+      image: "media/Chatons.gif",
+      answers: ["10", "12", "3", "5"],
+      correct: 1,
       time: 30,
     },
     {
