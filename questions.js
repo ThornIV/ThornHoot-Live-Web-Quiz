@@ -152,7 +152,7 @@ const QUIZ = {
     {
       type: "slide",
       title: "Pause chats terminée",
-      text: "Bon c'est bon, ca suffit la folle aux chats ! ",
+      text: "Bon c'est bon, ça suffit la folle aux chats ! ",
       image: "media/Cat throw.gif", // optionnel : lien d'une image ou d'un GIF
     },
     {
