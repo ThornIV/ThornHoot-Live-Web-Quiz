@@ -150,6 +150,45 @@ const QUIZ = {
       time: 30,
     },
     {
+      type: "slide",
+      title: "Pause chats terminée",
+      text: "Bon c'est bon, ca suffit la folle aux chats ! ",
+      image: "media/Cat throw.gif", // optionnel : lien d'une image ou d'un GIF
+    },
+    {
+      type: "slide",
+      title: "Mise en situation",
+      text: "Bon maintenant, comment se comporte Clara si... ",
+      image: "media/Situation.gif", // optionnel : lien d'une image ou d'un GIF
+    },
+    {
+      text: "Clara se balade dans une librairie : ",
+      image: "media/Librairie.png",
+      answers: ["Si elle repère un livre violet (et intéressant), elle l'offre à Mélia.", "Elle cherche les livres sur les chats, elle ne lit que ça après tout... ", "Elle achète le dernier livre de Glucksmann (par pitié)", "Elle sort, elle déteste les livres."],
+      correct: 0,
+      time: 30,
+    },
+    {
+      text: "Clara suit un tuto (recette / DIY) : ",
+      image: "media/DIY.gif",
+      answers: ["Elle suit minutieusement chaque étape !", "C'est bon, on a compris on va passer un peu... ", "Vas y toi, j'ai peur de rater...", "Bon finalement, c'est trop compliqué, on va pas le faire hein ?!"],
+      correct: 1,
+      time: 30,
+    },
+    {
+      text: "Elle se trouve face à ces plats : ",
+      image: "media/food.gif",
+      answers: ["Elle choisit la tartiflette", "Elle choisit les huîtres au champagne", "Elle choisit la blanquette de veau", "Elle choisit les lasagnes"],
+      correct: 3,
+      time: 30,
+    },
+    {
+      type: "slide",
+      title: "Fin des mises en situation",
+      text: "Revenons à des questions plus simples. ",
+      image: "media/TheEnd.gif", // optionnel : lien d'une image ou d'un GIF
+    },
+    {
       text: "Dans combien de pays a-t-elle travaillé ?",
       image: "media/Work.png",
       answers: ["1", "2", "3", "4"],
