@@ -162,14 +162,14 @@ const QUIZ = {
       image: "media/Situation.gif", // optionnel : lien d'une image ou d'un GIF
     },
     {
-      text: "Clara se balade dans une librairie : ",
+      text: "Elle se balade dans une librairie : ",
       image: "media/Librairie.png",
       answers: ["Si elle repère un livre violet (et intéressant), elle l'offre à Mélia.", "Elle cherche les livres sur les chats, elle ne lit que ça après tout... ", "Elle achète le dernier livre de Glucksmann (par pitié)", "Elle sort, elle déteste les livres."],
       correct: 0,
       time: 30,
     },
     {
-      text: "Clara suit un tuto (recette / DIY) : ",
+      text: "Elle suit un tuto (recette / DIY) : ",
       image: "media/DIY.gif",
       answers: ["Elle suit minutieusement chaque étape !", "C'est bon, on a compris on va passer un peu... ", "Vas y toi, j'ai peur de rater...", "Bon finalement, c'est trop compliqué, on va pas le faire hein ?!"],
       correct: 1,
@@ -180,6 +180,13 @@ const QUIZ = {
       image: "media/food.gif",
       answers: ["Elle choisit la tartiflette", "Elle choisit les huîtres au champagne", "Elle choisit la blanquette de veau", "Elle choisit les lasagnes"],
       correct: 3,
+      time: 30,
+    },
+    {
+      text: "Elle finit son thé ou toute infusion similaire : ",
+      image: "media/Tea.gif",
+      answers: ["Elle oublie sa tasse et en prend une autre", "Elle met sa tasse dans la machine", "Elle dépose sa tasse dans l'évier", "Elle ne boit pas de thé seulement du café"],
+      correct: 0,
       time: 30,
     },
     {
